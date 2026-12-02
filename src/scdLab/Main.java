@@ -7,8 +7,9 @@ public class Main {
         System.out.println("Welcome to Lab 07!");
         System.out.println("GitHub Integration and Java Concurrency");
         
-        
         System.out.println("Welcome to Lab 07 - LOCAL VERSION!");
+        System.out.println("Welcome to Lab 07 - REMOTE VERSION!");
+
         
 
     }
