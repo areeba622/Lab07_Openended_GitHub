@@ -7,7 +7,7 @@ public class Main {
         System.out.println("Welcome to Lab 07!");
         System.out.println("GitHub Integration and Java Concurrency");
         
-        System.out.println("This line is commited locally in eclipse!/n This line is changed then commited in github.");
+        System.out.println("This line is changed then commited from github!");
         
 
     }
